@@ -178,6 +178,13 @@ section.content-section{padding:clamp(74px,9vw,118px) 0}
 .field input,.field select,.field textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid #d7e3d041;border-radius:3px;background:#f6f7f2;color:#1a2c21;font-size:.84rem}
 .field textarea{min-height:105px;resize:vertical}
 .contact-form .btn{justify-self:start;margin-top:3px;border:0;cursor:pointer}
+.contact-form .btn:disabled{opacity:.65;cursor:wait}
+.honeypot-field{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.portal-link{color:#d6e7d7;text-decoration:none;font-size:.82rem;font-weight:700;white-space:nowrap}
+.portal-link:hover{color:var(--accent)}
+.chat-save-option{display:flex;align-items:center;gap:7px;padding:0 14px 8px;color:#738278;font-size:.72rem;line-height:1.4}
+.chat-save-option input{accent-color:#174c3b}
+.chat-save-option a{color:#174c3b;text-underline-offset:2px}
 .contact-status{min-height:20px;margin:0;color:#d5edb9;font-size:.72rem}
 .form-routing{margin:0;color:#aab9ad;font-size:.64rem;line-height:1.6}
 footer{padding:24px 0;border-top:1px solid #dce3db;background:var(--paper);color:#65736a}

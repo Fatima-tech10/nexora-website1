@@ -1,6 +1,9 @@
 [build]
-  publish = "."
-  functions = "netlify/functions"
+  command = "pnpm build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
 
 [functions]
-  node_bundler = "esbuild"
+  directory = "netlify/functions"

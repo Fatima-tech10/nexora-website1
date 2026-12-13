@@ -25,6 +25,7 @@
         <a href="#contact">Contact</a>
       </div>
       <div class="nav-actions">
+        <a class="portal-link" href="/login">Customer portal</a>
         <a class="nav-cta" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menu</button>
       </div>
@@ -188,17 +189,17 @@
           <h2 class="section-title">Let's explore better ways forward.</h2>
           <p>Nexora is an early-stage proposed venture. We welcome thoughtful conversations with businesses, researchers and technology professionals interested in practical industry innovation.</p>
           <p><strong>Email:</strong> <a class="contact-email" href="mailto:monijasikandar688@gmail.com">monijasikandar688@gmail.com</a></p>
-          <p class="form-note">Or use the form below. Form submissions are processed when this site is deployed on Netlify.</p>
+          <p class="form-note">Or use the form below. Submissions are stored securely for Nexora to review. You can also contact us directly by email.</p>
         </div>
-        <form class="contact-form reveal" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="./success.html">
-          <input type="hidden" name="form-name" value="contact">
+        <form class="contact-form reveal" id="contact-form" name="contact" method="POST" action="/api/contact">
           <div class="field" hidden><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></div>
+          <div class="field honeypot-field" aria-hidden="true"><label for="company-field">Company</label><input id="company-field" name="company" tabindex="-1" autocomplete="off"></div>
           <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
           <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
           <div class="field"><label for="interest">What are you interested in?</label><select id="interest" name="interest"><option value="Agriculture">Agriculture</option><option value="Resources and energy">Resources and energy</option><option value="Business intelligence">Business intelligence</option><option value="Other">Other</option></select></div>
           <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
           <button class="btn btn-primary" type="submit">Send message <span class="btn-arrow" aria-hidden="true">↗</span></button>
-          <p class="form-routing">On GitHub Pages, sending opens your email app with a draft. On Netlify, the form is handled by Netlify Forms.</p>
+          <p class="form-routing">Your inquiry is sent securely to Nexora for review. The email link remains available if the form is unavailable.</p>
           <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -209,9 +210,10 @@
     <button class="chat-toggle" id="chat-toggle" type="button" aria-expanded="false" aria-controls="chat-panel"><span class="chat-spark" aria-hidden="true">✳</span> Ask Nexora</button>
     <section class="chat-panel" id="chat-panel" role="dialog" aria-label="Nexora AI assistant" aria-modal="false" hidden>
       <header class="chat-head"><span class="chat-brand"><small>Website assistant</small><strong>Nexora AI</strong></span><button class="chat-close" id="chat-close" type="button" aria-label="Close chat">×</button></header>
-      <p class="chat-privacy">AI replies may be inaccurate. Messages are sent to OpenAI to generate replies; don’t share private information. Replies require the Netlify server deployment.</p>
+      <p class="chat-privacy">AI replies may be inaccurate. Messages are sent to OpenAI to generate replies. Select the checkbox to save the chat to your signed-in account; don’t share private information.</p>
       <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"><div class="chat-bubble bot">Hi! I can answer questions about Nexora, its planned divisions, and how to get in touch.</div></div>
       <div class="chat-status" id="chat-status" role="status" aria-live="polite"></div>
+      <label class="chat-save-option"><input id="chat-save" type="checkbox"> Save this conversation to my account <a href="/login">Sign in</a></label>
       <form class="chat-form" id="chat-form"><label class="sr-only" for="chat-input">Ask a question about Nexora</label><textarea id="chat-input" name="message" rows="1" maxlength="1500" placeholder="Ask about Nexora…" required></textarea><button id="chat-send" type="submit">Send</button></form>
     </section>
   </div>

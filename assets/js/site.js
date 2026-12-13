@@ -103,21 +103,43 @@
 
   const contactForm = document.querySelector('#contact-form');
   const contactStatus = document.querySelector('#contact-status');
-  if (contactForm && /\.github\.io$/i.test(window.location.hostname)) {
-    contactForm.addEventListener('submit', (event) => {
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (event) => {
       event.preventDefault();
       const values = new FormData(contactForm);
-      const subject = 'Nexora website inquiry: ' + (values.get('interest') || 'General');
-      const body = [
-        'Name: ' + (values.get('name') || ''),
-        'Email: ' + (values.get('email') || ''),
-        'Interest: ' + (values.get('interest') || ''),
-        '',
-        values.get('message') || ''
-      ].join('\n');
-      const query = new URLSearchParams({ subject, body });
-      contactStatus.textContent = 'Your email app should open with this message. Review it and send it from there.';
-      window.location.href = 'mailto:monijasikandar688@gmail.com?' + query.toString();
+      const submit = contactForm.querySelector('button[type="submit"]');
+      if (submit?.disabled) return;
+      if (submit) submit.disabled = true;
+      contactStatus.textContent = 'Sending your inquiry…';
+      try {
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: values.get('name'),
+            email: values.get('email'),
+            interest: values.get('interest'),
+            message: values.get('message'),
+            company: values.get('company') || '',
+            botField: values.get('bot-field') || ''
+          })
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || 'The inquiry could not be submitted. Please email Nexora directly.');
+        contactStatus.textContent = result.message || 'Your inquiry has been received.';
+        contactForm.reset();
+      } catch (error) {
+        if (location.hostname.endsWith('.github.io')) {
+          const subject = `Nexora inquiry: ${values.get('interest') || 'General'}`;
+          const body = `Name: ${values.get('name')}\nEmail: ${values.get('email')}\nInterest: ${values.get('interest')}\n\n${values.get('message')}`;
+          location.href = `mailto:monijasikandar688@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          contactStatus.textContent = 'Your email app should open with a draft. Review it and send it to complete your inquiry.';
+        } else {
+          contactStatus.textContent = error.message || 'The inquiry could not be submitted. Please email Nexora directly.';
+        }
+      } finally {
+        if (submit) submit.disabled = false;
+      }
     });
   }
 
@@ -188,7 +210,12 @@
   const chatMessages = document.querySelector('#chat-messages');
   const chatStatus = document.querySelector('#chat-status');
   const chatSend = document.querySelector('#chat-send');
+  const chatSave = document.querySelector('#chat-save');
   const chatHistory = [];
+  let chatConversationId = null;
+  chatSave?.addEventListener('change', () => {
+    if (!chatSave.checked) chatConversationId = null;
+  });
 
   function addChatMessage(text, role) {
     const bubble = document.createElement('div');
@@ -212,10 +239,6 @@
     event.preventDefault();
     const message = chatInput.value.trim();
     if (!message || chatSend.disabled) return;
-    if (/\.github\.io$/i.test(window.location.hostname)) {
-      chatStatus.textContent = 'Chat replies require the Netlify server deployment. Use the email option on this GitHub Pages version.';
-      return;
-    }
     chatInput.value = '';
     chatHistory.push({ role: 'user', content: message });
     if (chatHistory.length > 10) chatHistory.splice(0, chatHistory.length - 10);
@@ -223,10 +246,14 @@
     chatStatus.textContent = 'Thinking…';
     chatSend.disabled = true;
     try {
-      const response = await fetch('./.netlify/functions/chat', {
+      const response = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: chatHistory })
+        body: JSON.stringify({
+          messages: chatHistory,
+          saveConversation: Boolean(chatSave?.checked),
+          conversationId: chatConversationId || undefined
+        })
       });
       let data = {};
       try { data = await response.json(); } catch {}
@@ -236,8 +263,9 @@
       }
       chatHistory.push({ role: 'assistant', content: data.reply });
       if (chatHistory.length > 10) chatHistory.splice(0, chatHistory.length - 10);
+      if (data.conversationId) chatConversationId = data.conversationId;
       addChatMessage(data.reply, 'assistant');
-      chatStatus.textContent = '';
+      chatStatus.textContent = data.saveNotice || (data.saved ? 'This conversation is saved to your account.' : '');
     } catch (error) {
       chatStatus.textContent = error.message || 'Could not reach the assistant. Please try again.';
     } finally {

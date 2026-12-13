@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title id="title">Nexora Resource concept illustration</title><desc id="desc">A conceptual flow map linking water, energy and operations through connected nodes.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102c28"/><stop offset=".55" stop-color="#173d38"/><stop offset="1" stop-color="#0c211d"/></linearGradient>
+ <radialGradient id="aqua"><stop stop-color="#8de0c5" stop-opacity=".3"/><stop offset="1" stop-color="#8de0c5" stop-opacity="0"/></radialGradient>
+ <linearGradient id="line" x2="1"><stop stop-color="#75d9bb" stop-opacity=".12"/><stop offset=".5" stop-color="#a9e6cf"/><stop offset="1" stop-color="#75d9bb" stop-opacity=".14"/></linearGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#ccf0df" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="900" height="520" fill="url(#bg)"/><circle cx="470" cy="244" r="300" fill="url(#aqua)"/><rect width="900" height="520" fill="url(#grid)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+ <path d="M184 268H364Q410 268 433 231L498 143h216"/><path d="M184 268H364Q405 268 433 306l65 88h216"/><path d="M498 143v251"/><path d="M184 268l134 125h180"/><path d="M184 268l134-125h180"/>
+</g>
+<g fill="#16342f" stroke="#a7e7cf" stroke-width="2">
+ <circle cx="184" cy="268" r="47"/><circle cx="498" cy="143" r="43"/><circle cx="498" cy="394" r="43"/><circle cx="714" cy="143" r="34"/><circle cx="714" cy="394" r="34"/><circle cx="318" cy="393" r="28"/><circle cx="318" cy="143" r="28"/>
+</g>
+<g fill="#9de4ca" opacity=".16"><circle cx="184" cy="268" r="62"/><circle cx="498" cy="143" r="58"/><circle cx="498" cy="394" r="58"/></g>
+<g fill="#e4f7ec" font-family="Arial,sans-serif" text-anchor="middle">
+ <text x="184" y="273" font-size="13" letter-spacing="1.4">FLOW</text>
+ <text x="498" y="148" font-size="12" letter-spacing="1">WATER</text>
+ <text x="498" y="399" font-size="12" letter-spacing="1">ENERGY</text>
+ <text x="714" y="147" font-size="10" letter-spacing="1">USE</text>
+ <text x="714" y="398" font-size="10" letter-spacing="1">LOAD</text>
+ <text x="318" y="147" font-size="9" letter-spacing="1">SOURCE</text>
+ <text x="318" y="397" font-size="9" letter-spacing="1">OPERATIONS</text>
+</g>
+<g fill="#b5efda">
+ <circle cx="363" cy="268" r="4"/><circle cx="433" cy="231" r="4"/><circle cx="433" cy="306" r="4"/><circle cx="616" cy="143" r="4"/><circle cx="616" cy="394" r="4"/>
+</g>
+<rect x="61" y="54" width="219" height="48" rx="4" fill="#0d211ce8" stroke="#c7f0dd38"/>
+<circle cx="84" cy="78" r="5" fill="#82ddc2"/><text x="100" y="82" fill="#eaf6ed" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.4">RESOURCE FLOW CONCEPT</text>
+</svg>
