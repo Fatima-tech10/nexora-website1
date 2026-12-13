@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title id="title">Nexora Business concept illustration</title><desc id="desc">A conceptual supply network linking inventory, procurement and planning nodes.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#15253a"/><stop offset=".55" stop-color="#1a3542"/><stop offset="1" stop-color="#10231f"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#9ec88d" stop-opacity=".23"/><stop offset="1" stop-color="#9ec88d" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#d4e6db" stroke-opacity=".09"/></pattern>
+ <linearGradient id="route" x2="1"><stop stop-color="#b4d99a" stop-opacity=".15"/><stop offset=".5" stop-color="#d2e6ad"/><stop offset="1" stop-color="#80c6a7" stop-opacity=".18"/></linearGradient>
+</defs>
+<rect width="900" height="520" fill="url(#bg)"/><circle cx="552" cy="243" r="330" fill="url(#glow)"/><rect width="900" height="520" fill="url(#grid)"/>
+<g fill="none" stroke="url(#route)" stroke-width="2">
+ <path d="M151 268h153l91-112h132l96 112h125"/><path d="M304 268l91 112h132l96-112"/><path d="M395 156v224"/><path d="M527 156v224"/><path d="M151 268l244-112M304 268h314"/>
+</g>
+<g fill="#182c31" stroke="#bbdaa6" stroke-width="2">
+ <rect x="103" y="225" width="96" height="86" rx="8"/><rect x="353" y="112" width="84" height="88" rx="8"/><rect x="485" y="112" width="84" height="88" rx="8"/><rect x="353" y="336" width="84" height="88" rx="8"/><rect x="485" y="336" width="84" height="88" rx="8"/><rect x="616" y="225" width="100" height="86" rx="8"/><rect x="759" y="225" width="80" height="86" rx="8"/>
+</g>
+<g fill="#dcebd4">
+ <path d="M126 251h50v7h-50zm0 17h50v7h-50zm0 17h33v7h-33z"/>
+ <path d="M373 138h44v7h-44zm0 17h34v7h-34zm0 17h44v7h-44z"/>
+ <path d="M505 138h44v7h-44zm0 17h34v7h-34zm0 17h44v7h-44z"/>
+ <path d="M373 362h44v7h-44zm0 17h34v7h-34zm0 17h44v7h-44z"/>
+ <path d="M505 362h44v7h-44zm0 17h34v7h-34zm0 17h44v7h-44z"/>
+ <path d="M638 250h55v7h-55zm0 17h44v7h-44zm0 17h55v7h-55z"/>
+</g>
+<g fill="#c8e7a6"><circle cx="304" cy="268" r="5"/><circle cx="395" cy="156" r="5"/><circle cx="527" cy="156" r="5"/><circle cx="618" cy="268" r="5"/><circle cx="395" cy="380" r="5"/><circle cx="527" cy="380" r="5"/></g>
+<rect x="55" y="53" width="249" height="48" rx="4" fill="#10221fe8" stroke="#d4e9cf38"/>
+<circle cx="78" cy="77" r="5" fill="#b9da92"/><text x="95" y="81" fill="#edf4e9" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.3">SUPPLY NETWORK CONCEPT</text>
+</svg>

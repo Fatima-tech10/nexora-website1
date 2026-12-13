@@ -1,33 +1,40 @@
 # Nexora Technologies website
 
-A responsive website for the Nexora concept. The page content is static, with interactive division filters and a chatbot that generates replies through a server-side function.
+A responsive, static website for the Nexora Technologies concept. The site preserves its three planned divisions, agriculture-first research focus, contact options and Nexora chatbot interface.
 
-## Publish the site and enable the chatbot
+## Website architecture
+
+- Static HTML with local CSS, JavaScript and SVG illustrations.
+- No build step or front-end framework is required.
+- GitHub Pages serves the static website from the repository root.
+- Netlify can host the same files and run the included chat function and contact form.
+
+## Chatbot deployment
 
 1. In Netlify, choose **Add new site → Import an existing project**.
-2. Connect GitHub and select `Fatima-tech10/nexora-website1`.
-3. Use `.` as the publish directory and leave the build command empty, then deploy. The included `netlify.toml` sets the functions directory.
-4. In Netlify, open **Site configuration → Environment variables** and add `OPENAI_API_KEY` with an API key from your OpenAI developer account. Keep the key in Netlify only; never put it in website files, GitHub, or a chat message.
-5. Redeploy the site so the function can read the new environment variable.
+2. Connect GitHub and select \`Fatima-tech10/nexora-website1\`.
+3. Use \`.\` as the publish directory and leave the build command empty. The included \`netlify.toml\` sets the functions directory.
+4. In Netlify, open **Site configuration → Environment variables** and add \`OPENAI_API_KEY\` with an API key from your OpenAI developer account. Keep the key in Netlify only; never put it in website files, GitHub or a chat message.
+5. Redeploy so the function can read the new environment variable.
 
-The chatbot uses a Netlify Function and the OpenAI Responses API. It will only reply when the site is deployed on Netlify and the environment variable is set. The GitHub Pages version can show the website and chatbot interface, but GitHub Pages cannot run this server function, so chat replies will not work there. Opening `index.html` directly has the same limitation.
+The chatbot uses a Netlify Function and the OpenAI Responses API. It replies only when the site is deployed on Netlify and the environment variable is set. GitHub Pages can display the assistant interface but cannot run the server function; the interface explains this and does not send chat messages to a missing endpoint. Opening \`index.html\` directly has the same limitation.
 
-OpenAI API usage may require billing on the API account. The chatbot is designed to answer questions about Nexora and its planned divisions. It tells visitors not to share private information. Messages sent to the chatbot are processed by OpenAI to generate replies.
+The assistant answers using the Nexora company guide in \`netlify/functions/chat.mjs\). Messages sent to it are processed by OpenAI. The interface advises visitors not to share private information. Chat history is held in the current browser page only and is capped at ten messages.
 
-## Publish the site and receive contact messages
+## Contact options
 
-1. After the first successful Netlify deploy, open **Forms** in the Netlify site dashboard and confirm the `contact` form appears.
-2. In the site's form settings, add an email notification for new submissions and choose the inbox that should receive them.
-3. Submit a test message from the deployed site and check that inbox.
+The public email address is available as a direct link. On GitHub Pages, the contact form opens the visitor's email app with a draft; the visitor reviews and sends it. On Netlify, the form is processed by Netlify Forms and redirects to \`success.html\`.
 
-The deployed site must be hosted on Netlify for this form setup to work. GitHub Pages and opening `index.html` directly will not process submissions. The form redirects to `success.html` after Netlify accepts a message.
+For Netlify form notifications, open **Forms** in the site dashboard and confirm the \`contact\` form appears. Add an email notification if you want submissions forwarded to an inbox. Netlify stores form submissions in the site's dashboard.
 
-The form includes required name, email and message fields plus a hidden honeypot field for basic bot filtering. Netlify stores submissions in the site's dashboard; configure notifications in Netlify if you want email alerts. Never put an email-service API key in browser code.
+## Existing interactions
 
-## Website features
+- Responsive navigation and accessible mobile menu.
+- Interactive CSS globe with drag and keyboard rotation, pause and reset controls.
+- Filterable division cards with expandable details and inquiry links.
+- Reduced-motion styling and scroll-triggered reveals.
+- Nexora chatbot interface with bounded in-page conversation context.
+- Contact form with a GitHub Pages email-draft fallback and Netlify Forms support.
+- Confirmation page and current-year footer.
 
-- Responsive mobile navigation
-- Filterable division cards and detail panels
-- AI chat assistant backed by a server-side function
-- Contact form and confirmation page
-- Scroll reveal effects and current-year footer
+All three divisions are planned areas of development. The visual model is illustrative and does not present live operational data or a built product.

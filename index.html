@@ -1,125 +1,226 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Nexora Technologies explores practical technology for agriculture, resources and business.">
-<meta name="theme-color" content="#f7f8f4">
-<title>Nexora Technologies | Intelligence That Moves Industries</title>
-<style>
-:root{--ink:#142b25;--green:#174c3b;--mint:#dcebe3;--paper:#f7f8f4;--muted:#66756e;--line:#dce3dd;--white:#fff;--lime:#c5e7a1;--shadow:0 22px 55px #183d3018}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}.wrap{width:min(1120px,90%);margin:auto}
-header{background:#f7f8f4ed;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(14px)}nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-weight:850;font-size:1.25rem;letter-spacing:.04em}.brand span{color:#438468}.links{display:flex;align-items:center;gap:26px;color:#40534b;font-size:.94rem}.links a{position:relative;transition:color .25s}.links a:after{content:"";position:absolute;left:0;bottom:-7px;width:100%;height:2px;background:#438468;transform:scaleX(0);transform-origin:right;transition:transform .28s}.links a:hover:after,.links a[aria-current=location]:after{transform:scaleX(1);transform-origin:left}.links a:hover,.links a[aria-current=location]{color:#438468}.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 11px;color:var(--ink);cursor:pointer}
-.hero{padding:92px 0 84px;background:linear-gradient(125deg,#e8f0e9 0%,#f7f8f4 58%,#dcebe3 100%)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}.eyebrow{color:#438468;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:18px;height:2px;background:#438468;vertical-align:middle;margin-right:9px}
-h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.06em;margin:18px 0 22px;max-width:700px}.lead{font-size:1.12rem;color:#52645b;max-width:590px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:7px;font-weight:750;font-size:.92rem;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--green);color:white}.primary:hover{background:#23654e}.secondary{border:1px solid #aebdb4;color:var(--green);background:#ffffff75}
-.visual{min-height:410px;border-radius:20px;background:radial-gradient(ellipse at 72% 24%,#276348 0%,#1a4939 38%,#163c30 72%);padding:28px;color:white;position:relative;overflow:hidden;box-shadow:var(--shadow);isolation:isolate}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff17;border-radius:50%;width:360px;height:360px;right:-116px;top:-134px;z-index:-1}.visual:after{width:260px;height:260px;right:-66px;top:-84px}.visual-label{font-size:.72rem;letter-spacing:.14em;color:#b8d6c6;text-transform:uppercase;position:relative;z-index:2}.visual h2{font-size:1.9rem;line-height:1.15;max-width:260px;margin:20px 0 28px;position:relative;z-index:2}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:absolute;left:28px;right:28px;bottom:28px;z-index:2}.metric{background:#ffffff12;border:1px solid #ffffff20;padding:14px;border-radius:10px;backdrop-filter:blur(10px);transition:background .3s,transform .3s}.metric:hover{background:#ffffff1d;transform:translateY(-3px)}.metric b{display:block;font-size:1.02rem}.metric small{color:#c6d9cf}.scene3d{position:absolute;right:1%;top:0;width:250px;height:235px;perspective:850px;pointer-events:none;z-index:1}.orbital-system{position:absolute;inset:0;transform-style:preserve-3d;animation:scene-float 7s ease-in-out infinite}.planet{position:absolute;width:116px;height:116px;right:55px;top:44px;border-radius:50%;transform:rotateX(58deg) rotateY(-18deg);background:radial-gradient(circle at 32% 26%,#d5edaa 0 4%,#7fbd77 19%,#4e9067 48%,#205842 74%,#153d31 100%);box-shadow:inset -16px -13px 24px #0b2b2390,inset 7px 8px 17px #e1f3bd55,0 18px 35px #071f1a66}.planet:before,.planet:after{content:"";position:absolute;inset:8px;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 18px,#e2f2c52b 19px 20px),repeating-linear-gradient(90deg,transparent 0 19px,#e2f2c51e 20px 21px);mask-image:radial-gradient(ellipse,black 40%,transparent 72%)}.planet:after{inset:0;background:linear-gradient(120deg,transparent 43%,#d6f0ae54 44%,transparent 46%);mask-image:none}.orbit{position:absolute;width:205px;height:84px;right:10px;top:62px;border:1px solid #c3e7ae85;border-radius:50%;transform:rotate(-27deg) rotateX(58deg);transform-style:preserve-3d;animation:orbit-turn 13s linear infinite}.orbit:before{content:"";position:absolute;width:9px;height:9px;top:8px;left:32px;border-radius:50%;background:#dbf2ad;box-shadow:0 0 16px #dbf2ad}.orbit-two{width:176px;height:73px;right:26px;top:67px;border-color:#95d6bc66;transform:rotate(42deg) rotateX(65deg);animation-duration:17s;animation-direction:reverse}.orbit-two:before{background:#9fe0c7;box-shadow:0 0 14px #9fe0c7;left:auto;right:20px;top:18px}.data-chip{position:absolute;display:grid;place-items:center;width:35px;height:35px;border-radius:10px;border:1px solid #ffffff40;background:#ffffff20;color:#ddf2ce;box-shadow:0 10px 22px #071f1a44;backdrop-filter:blur(8px);font-size:.82rem}.chip-one{top:44px;left:20px;transform:translateZ(34px) rotate(-8deg)}.chip-two{right:16px;bottom:30px;transform:translateZ(50px) rotate(9deg)}.chip-three{left:27px;bottom:48px;transform:translateZ(24px) rotate(7deg)}.hero-grid>div:first-child{animation:hero-enter .8s both}.hero-grid>.visual{animation:hero-enter .8s .12s both}.visual-label,.visual h2,.metrics{animation:hero-enter .7s .24s both}
-section{padding:78px 0}.section-head{max-width:680px;margin-bottom:34px}.section-head h2,.split h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.045em;margin:10px 0 14px}.section-head p,.split p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:25px;min-height:220px;transition:transform .2s,box-shadow .2s}.card{transform-style:preserve-3d}.card:hover{transform:translateY(-6px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));box-shadow:0 26px 60px #183d3022;border-color:#c5d8cc}.card:nth-child(2){transition-delay:.06s}.card:nth-child(3){transition-delay:.12s}.num{color:#438468;font-weight:800;font-size:.8rem;letter-spacing:.1em}.card h3{margin:16px 0 9px;font-size:1.25rem}.card p{margin:0;color:var(--muted);font-size:.95rem}.card button{margin-top:18px;border:0;background:none;padding:0;color:var(--green);font-weight:750;cursor:pointer}.card button:hover{text-decoration:underline}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 20px}.filter{border:1px solid #cbd8ce;border-radius:99px;padding:8px 15px;color:#355448;background:#fff;cursor:pointer}.filter[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}.detail-panel{margin-top:18px;background:#fff;border-left:4px solid #438468;border-radius:8px;padding:20px 22px;box-shadow:0 10px 30px #183d3010}.detail-panel[hidden]{display:none}.detail-panel h3{margin:0 0 6px}.detail-panel p{margin:0;color:var(--muted)}
-.band{background:#eaf0e9}.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.steps{display:grid;gap:16px}.step{display:flex;gap:16px;padding:17px 0;border-bottom:1px solid #d3ded5}.step strong{color:#438468;font-size:1.1rem}.industries{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.pill{border:1px solid #cbd8ce;border-radius:99px;padding:7px 13px;color:#355448;background:#fff;font-size:.88rem}
-.contact{background:#163c30;color:white}.contact .eyebrow{color:#a9d1ba}.contact .eyebrow:before{background:var(--lime)}.contact p{color:#d0dfd6;max-width:620px}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:start}.contact h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.04em;margin:12px 0}.contact-form{display:grid;gap:14px;background:#ffffff0e;border:1px solid #ffffff22;border-radius:14px;padding:24px}.field{display:grid;gap:6px}.field label{font-size:.88rem;font-weight:700}.field input,.field textarea,.field select{width:100%;padding:11px 12px;border:1px solid #ffffff50;border-radius:7px;background:#ffffff;color:var(--ink)}.field textarea{min-height:110px;resize:vertical}.contact-form .btn{border:0;cursor:pointer}.form-note{font-size:.84rem;color:#c5d9ce;margin:0}
-footer{padding:25px 0;color:#7b8981;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.reveal{opacity:0;transform:translateY(18px) scale(.99);transition:opacity .7s cubic-bezier(.2,.75,.25,1),transform .7s cubic-bezier(.2,.75,.25,1)}.reveal.visible{opacity:1;transform:none}.card.reveal:nth-child(2){transition-delay:.1s}.card.reveal:nth-child(3){transition-delay:.2s}.detail-panel{animation:panel-in .35s cubic-bezier(.2,.75,.25,1)}.step{transition:padding .25s,color .25s}.step:hover{padding-left:8px}.pill{transition:transform .22s,background .22s,border-color .22s}.pill:hover{transform:translateY(-3px);background:#edf5eb;border-color:#a8c4ae}@keyframes scene-float{0%,100%{transform:translateY(0) rotateY(-3deg)}50%{transform:translateY(-8px) rotateY(4deg)}}@keyframes orbit-turn{to{rotate:360deg}}@keyframes hero-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}@keyframes panel-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-:focus-visible{outline:3px solid #7ebd89;outline-offset:3px}
-@media(max-width:760px){.menu-toggle{display:block}.links{display:none;position:absolute;top:76px;left:0;right:0;padding:14px 5% 20px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:14px}.links.open{display:flex}.hero{padding:65px 0}.hero-grid,.split,.contact-grid{grid-template-columns:1fr;gap:30px}.visual{min-height:390px}.scene3d{right:-1%;top:-8px;transform:scale(.88);transform-origin:top right}.visual h2{max-width:230px}.cards{grid-template-columns:1fr}.card{min-height:0}section{padding:60px 0}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
-
-/* Nexora editorial redesign, inspired by the supplied portfolio reference */
-:root{--ink:#202b25;--green:#294b3b;--mint:#e4ebe1;--paper:#f7f6f1;--muted:#74766e;--line:#deded3;--white:#fff;--lime:#cad8b7;--gold:#9d855e;--shadow:0 22px 60px #263d3016}
-html{scroll-padding-top:84px}body{background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-header{background:#f7f6f1e8;border-color:#deded3;backdrop-filter:blur(16px)}nav{height:76px}.brand{font-family:Georgia,"Times New Roman",serif;font-size:1.45rem;font-weight:500;letter-spacing:-.055em}.brand span{color:var(--gold)}.links{gap:26px;color:#676b62;font-size:.73rem;letter-spacing:.08em;text-transform:uppercase}.links a{transition:color .25s}.links a:after{background:var(--gold)}
-.hero{position:relative;overflow:hidden;min-height:min(820px,calc(100svh - 76px));padding:78px 0 40px;background:radial-gradient(circle at 83% 31%,#e9eddf 0,transparent 29%),radial-gradient(circle at 16% 94%,#eeeee7 0,transparent 34%),var(--paper)}
-.hero:before{content:"";position:absolute;width:580px;height:580px;border:1px solid #b6b9a84d;border-radius:50%;right:-190px;top:24px;pointer-events:none}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #b6b9a82e;border-radius:50%;right:-115px;top:98px;pointer-events:none}
-.hero-grid{position:relative;z-index:1;grid-template-columns:1.02fr .98fr;gap:28px;align-items:center}.hero-copy{max-width:680px}.eyebrow{color:var(--gold);font-size:.68rem;letter-spacing:.19em;font-weight:800}.eyebrow:before{background:var(--gold);width:24px}h1{font:400 clamp(3.65rem,7.8vw,7.1rem)/.92 Georgia,"Times New Roman",serif;letter-spacing:-.072em;max-width:760px;margin:25px 0 25px}h1 em{color:#718875;font-weight:400}.lead{font-size:1.02rem;line-height:1.85;color:#72756e;max-width:570px}.actions{margin-top:28px}.btn{border-radius:2px;padding:14px 20px;font-size:.75rem;letter-spacing:.015em;transition:transform .3s,background .3s,color .3s,box-shadow .3s}.primary{background:#1c3029}.primary:hover{background:#516b56}.secondary{border-color:#c9cbbf;color:var(--ink);background:transparent}.scrollcue{display:flex;width:max-content;align-items:center;gap:10px;margin-top:25px;color:#77796f;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase}.scrollcue:before{content:"↓";font-size:1.2rem;color:var(--gold)}.scrollcue:hover{color:var(--green)}
-.model-shell{position:relative;min-height:475px;overflow:hidden;isolation:isolate;touch-action:pan-y;cursor:grab}.model-shell:active{cursor:grabbing}.model-shell:before,.model-shell:after{content:"";position:absolute;width:370px;height:370px;left:50%;top:48%;transform:translate(-50%,-50%);border:1px solid #b5c2aa8c;border-radius:50%;z-index:-1}.model-shell:after{width:275px;height:275px;border-color:#c4cbb77a}.scene3d{position:absolute;inset:0;perspective:1000px;pointer-events:none}.orbital-system{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .25s ease-out;animation:scene-float 8s ease-in-out infinite}.planet{position:absolute;width:220px;height:220px;left:50%;top:49%;right:auto;transform:translate(-50%,-50%) rotateX(57deg) rotateY(-18deg);background:radial-gradient(circle at 31% 24%,#eef0d4 0 3%,#b6c5a0 15%,#829c7d 42%,#537761 67%,#294d3d 100%);box-shadow:inset -27px -25px 40px #1c392e76,inset 13px 12px 28px #fbf4d67a,0 28px 50px #354d3d30}.planet:before,.planet:after{inset:4px;background:repeating-linear-gradient(0deg,transparent 0 21px,#fff9dc52 22px 23px),repeating-linear-gradient(90deg,transparent 0 23px,#fff9dc38 24px 25px);mask-image:radial-gradient(ellipse,black 43%,transparent 73%)}.planet:after{inset:0;background:linear-gradient(118deg,transparent 44%,#f5edc770 45%,transparent 47%);mask-image:none}.orbit{width:350px;height:140px;left:50%;top:49%;right:auto;border-color:#8f9c7eaa;transform:translate(-50%,-50%) rotate(-27deg) rotateX(58deg)}.orbit:before{width:8px;height:8px;top:9px;left:56px;background:#b3915a;box-shadow:0 0 16px #ba9a64}.orbit-two{width:310px;height:118px;left:50%;top:49%;right:auto;border-color:#7d9c8c80;transform:translate(-50%,-50%) rotate(42deg) rotateX(65deg)}.orbit-two:before{background:#789783;box-shadow:0 0 14px #789783;left:auto;right:36px;top:24px}.data-chip{width:40px;height:40px;border-radius:50%;border:1px solid #c4cbbd;background:#f6f5edc9;color:#6c7b68;box-shadow:0 14px 24px #233e2d20;backdrop-filter:blur(8px)}.chip-one{top:22%;left:17%;transform:translateZ(34px) rotate(-8deg)}.chip-two{right:14%;bottom:22%;transform:translateZ(50px) rotate(9deg)}.chip-three{left:12%;bottom:30%;transform:translateZ(24px) rotate(7deg)}.stage-label,.stage-foot{position:absolute;font-size:.58rem;letter-spacing:.17em;color:#77796f}.stage-label{top:4%;right:2%;}.stage-foot{bottom:4%;left:2%;}.model-controls{position:absolute;right:2%;bottom:2%;display:flex;gap:7px}.model-control{width:33px;height:33px;border:1px solid #c9cbbf;background:#f7f6f1c9;color:#435347;border-radius:50%;cursor:pointer;transition:background .2s,transform .2s}.model-control:hover{background:#e6e9dc;transform:translateY(-2px)}.model-shell.paused .orbital-system,.model-shell.paused .orbit{animation-play-state:paused}.hero-metrics{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:22px;border-top:1px solid #d7d8ce;border-bottom:1px solid #d7d8ce}.hero-metrics .metric{padding:16px 20px 16px 0;border:0;border-radius:0;background:transparent;backdrop-filter:none}.hero-metrics .metric+.metric{border-left:1px solid #d7d8ce;padding-left:20px}.hero-metrics .metric:hover{background:transparent;transform:none}.hero-metrics b{font:400 1rem Georgia,"Times New Roman",serif;color:#313b32}.hero-metrics small{display:block;margin-top:4px;color:#77796f;font-size:.7rem}
-section{padding:clamp(66px,9vw,116px) 0}.section-head{max-width:720px;margin-bottom:38px}.section-head h2,.split h2,.contact h2{font:400 clamp(2.3rem,5vw,4.25rem)/1.03 Georgia,"Times New Roman",serif;letter-spacing:-.058em}.section-head p,.split p{font-size:.94rem;line-height:1.9;color:var(--muted)}.band{background:#eeeee8;border-top:1px solid #e1e1d8;border-bottom:1px solid #e1e1d8}.cards{grid-template-columns:repeat(3,1fr);gap:1px;background:#d6d8cf;border:1px solid #d6d8cf}.card{background:var(--paper);border:0;border-radius:0;padding:27px;min-height:225px;box-shadow:none;transition:background .3s,transform .35s,box-shadow .35s}.card:hover{background:#fffefa;transform:translateY(-4px);box-shadow:0 16px 35px #263d3012;border-color:transparent}.num{font-size:.63rem;letter-spacing:.16em;color:var(--gold)}.card h3{font:400 1.5rem Georgia,"Times New Roman",serif;letter-spacing:-.03em}.card p{font-size:.85rem;line-height:1.75;color:var(--muted)}.card button{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#4b5b4c}.filters{gap:7px;margin-bottom:24px}.filter{border-radius:0;background:transparent;border-color:#c7c9be;color:#5d6258;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;padding:9px 14px;transition:background .25s,color .25s,border-color .25s}.filter[aria-pressed=true]{background:#243a30;border-color:#243a30;color:white}.detail-panel{background:#faf9f4;border-left:2px solid var(--gold);border-radius:0;box-shadow:none;padding:22px}.split{gap:clamp(30px,8vw,110px)}.steps{gap:0}.step{padding:22px 0;border-bottom:1px solid #d7d8ce;transition:padding .3s}.step strong{font:400 1.75rem Georgia,"Times New Roman",serif;color:var(--gold)}.step b{font:400 1.15rem Georgia,"Times New Roman",serif}.step span{font-size:.83rem;color:var(--muted)}.pill{border-radius:0;background:transparent;border-color:#d4d5cb;color:#63675d;font-size:.66rem;letter-spacing:.09em;text-transform:uppercase;padding:9px 12px}.contact{background:#24392f;color:#f7f5ed}.contact .eyebrow{color:#c4a875}.contact .eyebrow:before{background:#c4a875}.contact p{color:#d2d5c9;line-height:1.85}.contact-grid{gap:clamp(30px,7vw,90px)}.contact-grid>div>p>a{color:#e5d2aa;border-bottom:1px solid #a99978}.contact-form{background:#ffffff09;border-color:#ffffff24;border-radius:0;padding:28px}.field label{color:#f5f2e8}.field input,.field textarea,.field select{border:1px solid #ffffff3b;border-radius:0;background:#f6f5ef;color:var(--ink)}.contact-form .primary{background:#d3c29f;color:#28362d}.form-note{color:#d1d3c8}.contact-form .btn{border-radius:0}
-footer{background:var(--paper);padding:26px 0;color:#77796f;border-top:1px solid var(--line)}.foot{font-size:.7rem;letter-spacing:.035em}
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s cubic-bezier(.2,.75,.25,1),transform .8s cubic-bezier(.2,.75,.25,1)}.reveal.visible{opacity:1;transform:none}.card.reveal:nth-child(2){transition-delay:.1s}.card.reveal:nth-child(3){transition-delay:.2s}
-@keyframes scene-float{0%,100%{transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateY(0)}50%{transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateY(-7px)}}@keyframes orbit-turn{to{rotate:360deg}}@keyframes hero-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:850px){.hero{min-height:0;padding-top:68px}.hero-grid{grid-template-columns:1fr;gap:20px}.hero-copy{max-width:750px}.hero h1{font-size:clamp(3.5rem,13vw,6.6rem)}.model-shell{min-height:390px;max-width:580px;width:100%;margin:0 auto}.metrics{position:relative;left:auto;right:auto;bottom:auto}.hero-metrics{grid-template-columns:repeat(2,1fr)}.hero-metrics .metric:nth-child(3){border-left:0;padding-left:0}.hero-metrics .metric:nth-child(n+3){border-top:1px solid #d7d8ce}.cards{grid-template-columns:1fr}.card{min-height:0}.split,.contact-grid{grid-template-columns:1fr;gap:30px}}
-@media(max-width:600px){nav{height:66px}.links{top:66px;background:var(--paper);font-size:.76rem}.hero{padding:58px 0 34px}.hero h1{font-size:clamp(3.25rem,15vw,5rem)}.lead{font-size:.91rem}.model-shell{min-height:310px}.planet{width:160px;height:160px}.orbit{width:260px;height:100px}.orbit-two{width:235px;height:90px}.model-shell:before{width:270px;height:270px}.model-shell:after{width:205px;height:205px}.hero-metrics .metric{padding:12px 12px 12px 0}.hero-metrics .metric+.metric{padding-left:12px}.hero-metrics .metric:nth-child(3){padding-left:0}.hero-metrics b{font-size:.9rem}.hero-metrics small{font-size:.62rem}.actions{gap:9px}.btn{padding:12px 14px;font-size:.68rem}.contact-form{padding:19px}.section-head h2,.split h2,.contact h2{font-size:clamp(2.25rem,11vw,3.4rem)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.orbital-system,.orbit,.hero-copy,.model-shell,.hero-metrics{animation:none!important}.reveal{opacity:1!important;transform:none!important;transition:none!important}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-
-/* Floating Nexora chat */
-.chat-toggle{position:fixed;right:22px;bottom:22px;z-index:30;display:flex;align-items:center;gap:10px;border:1px solid #d7c9a7;background:#263b30;color:#f8f5ea;border-radius:999px;padding:13px 18px;box-shadow:0 12px 32px #16261f38;font-size:.76rem;font-weight:750;letter-spacing:.04em;cursor:pointer;transition:transform .25s,background .25s}.chat-toggle:hover{background:#415b48;transform:translateY(-3px)}.chat-toggle .chat-spark{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#d5c39d;color:#263b30;font-size:.9rem}
-.chat-panel{position:fixed;right:22px;bottom:84px;z-index:31;width:min(390px,calc(100vw - 32px));height:min(560px,calc(100dvh - 120px));display:grid;grid-template-rows:auto auto 1fr auto;background:#f8f7f1;border:1px solid #d7d8ce;box-shadow:0 24px 75px #1b2d2450}.chat-panel[hidden]{display:none}.chat-head{display:flex;align-items:center;justify-content:space-between;padding:17px 18px;background:#263b30;color:#f8f5ea}.chat-brand{display:grid;gap:2px}.chat-brand small{color:#d1c19d;font-size:.57rem;letter-spacing:.16em;text-transform:uppercase}.chat-brand strong{font:400 1.15rem Georgia,serif}.chat-close{border:1px solid #ffffff45;background:transparent;color:white;width:31px;height:31px;cursor:pointer;font-size:1rem}.chat-privacy{margin:0;padding:10px 15px;border-bottom:1px solid #e2e1d8;color:#74766e;font-size:.64rem;line-height:1.5}.chat-messages{display:flex;flex-direction:column;gap:10px;overflow:auto;padding:15px}.chat-bubble{max-width:88%;padding:10px 12px;font-size:.77rem;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}.chat-bubble.bot{align-self:flex-start;background:#edeee7;color:#323b32;border-left:2px solid #9d855e}.chat-bubble.user{align-self:flex-end;background:#31483a;color:#f8f5ea}.chat-status{min-height:18px;padding:0 15px;color:#77796f;font-size:.64rem}.chat-form{display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px;border-top:1px solid #deded3;background:#f8f7f1}.chat-form textarea{min-height:42px;max-height:95px;resize:vertical;border:1px solid #d2d3c9;background:white;padding:10px;font:inherit;font-size:.75rem;color:var(--ink)}.chat-form button{align-self:end;min-height:42px;padding:0 13px;border:0;background:#263b30;color:white;cursor:pointer;font-size:.7rem}.chat-form button:disabled{opacity:.55;cursor:wait}.chat-form textarea:focus-visible,.chat-form button:focus-visible,.chat-toggle:focus-visible,.chat-close:focus-visible{outline:3px solid #b69e6c;outline-offset:2px}
-@media(max-width:600px){.chat-toggle{right:14px;bottom:14px}.chat-panel{right:12px;bottom:72px;height:min(560px,calc(100dvh - 96px))}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nexora Technologies explores practical technology for agriculture, resources and business.">
+  <meta name="theme-color" content="#0b1b16">
+  <meta property="og:title" content="Nexora Technologies | Intelligence That Moves Industries">
+  <meta property="og:description" content="A research-first technology venture focused on practical solutions across agriculture, resources and business.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/images/nexora-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <title>Nexora Technologies | Intelligence That Moves Industries</title>
+  <script src="./assets/js/site.js" defer></script>
 </head>
 <body>
-<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#home" aria-label="Nexora home">NEXORA<span>.</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menu</button><div class="links" id="site-links"><a href="#about">About</a><a href="#divisions">Divisions</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div></nav></header>
-<main>
-<section class="hero" id="home"><div class="wrap">
-<div class="hero-grid">
-<div class="hero-copy"><div class="eyebrow">Technology · Agriculture · Industry</div><h1>Intelligence that moves <em>industries.</em></h1><p class="lead">Nexora Technologies is a proposed technology venture focused on turning complex industry challenges into practical, data-driven solutions.</p><div class="actions"><a class="btn primary" href="#divisions">Explore our focus <span aria-hidden="true">↗</span></a><a class="btn secondary" href="#about">Discover Nexora</a></div><a class="scrollcue" href="#about">Scroll to explore</a></div>
-<div class="model-shell" aria-label="Interactive 3D illustration of connected industry systems"><div class="scene3d" role="img" aria-label="A rotating globe with connected data points"><div class="orbital-system"><div class="orbit"></div><div class="orbit orbit-two"></div><div class="planet"></div><span class="data-chip chip-one">✳</span><span class="data-chip chip-two">⌁</span><span class="data-chip chip-three">↗</span></div></div><div class="stage-label">NEXORA / CONNECTED SYSTEMS</div><div class="stage-foot">INTERACTIVE CONCEPT · DRAG TO ROTATE</div><div class="model-controls"><button type="button" class="model-control" id="pause-model" aria-pressed="false" aria-label="Pause model rotation">Ⅱ</button><button type="button" class="model-control" id="reset-model" aria-label="Reset model rotation">↺</button></div></div>
-</div>
-<div class="metrics hero-metrics"><div class="metric"><b>01 / Discover</b><small>Understand real challenges</small></div><div class="metric"><b>02 / Build</b><small>Create practical solutions</small></div><div class="metric"><b>03 / Measure</b><small>Focus on useful outcomes</small></div><div class="metric"><b>04 / Expand</b><small>Grow across industries</small></div></div>
-</div></section>
-<section id="about"><div class="wrap split reveal"><div><div class="eyebrow">About Nexora</div><h2>Technology should solve meaningful problems.</h2></div><div><p>Our vision is to help businesses make clearer, faster and more informed decisions through intelligent software, responsible AI and connected operational insights.</p><p>We plan to begin with agriculture and food-processing businesses, learn directly from industry needs, and expand into other sectors as our capabilities mature.</p></div></div></section>
-<section class="band" id="divisions"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Our areas of focus</div><h2>Three connected technology divisions.</h2><p>A long-term structure designed to address production, resource and business challenges. These are planned areas of development, not currently available products.</p></div><div class="filters" role="group" aria-label="Filter divisions"><button class="filter" type="button" data-filter="all" aria-pressed="true">All areas</button><button class="filter" type="button" data-filter="agriculture" aria-pressed="false">Agriculture</button><button class="filter" type="button" data-filter="resources" aria-pressed="false">Resources</button><button class="filter" type="button" data-filter="business" aria-pressed="false">Business</button></div><div class="cards" id="division-cards">
-<article class="card reveal" data-category="agriculture"><div class="num">DIVISION 01</div><h3>Nexora Agri</h3><p>Agricultural intelligence for production visibility, crop insights and harvest forecasting.</p><button type="button" data-title="Nexora Agri" data-detail="Explore practical tools for understanding crop conditions, improving production visibility and planning harvests.">Learn more <span aria-hidden="true">→</span></button></article>
-<article class="card reveal" data-category="resources"><div class="num">DIVISION 02</div><h3>Nexora Resource</h3><p>Data-led approaches to monitoring and optimizing water, energy and operational resources.</p><button type="button" data-title="Nexora Resource" data-detail="Investigate ways to track resource use and help teams make clearer decisions about water, energy and operations.">Learn more <span aria-hidden="true">→</span></button></article>
-<article class="card reveal" data-category="business"><div class="num">DIVISION 03</div><h3>Nexora Business</h3><p>Business intelligence for procurement, inventory, supply-chain visibility and better planning.</p><button type="button" data-title="Nexora Business" data-detail="Connect operational information to support clearer procurement, inventory and supply-chain planning.">Learn more <span aria-hidden="true">→</span></button></article>
-</div><div class="detail-panel" id="division-detail" role="status" aria-live="polite" hidden><h3></h3><p></p></div></div></section>
-<section><div class="wrap split"><div><div class="eyebrow">First market</div><h2>Starting with agriculture. Built with industry in mind.</h2><p>Our initial research focus is commercial agriculture and food processing, including the mango value chain. We aim to understand operational needs before selecting and building a first product.</p><div class="industries"><span class="pill">Agriculture</span><span class="pill">Food processing</span><span class="pill">Manufacturing</span><span class="pill">Logistics</span><span class="pill">Energy</span></div></div><div class="steps" id="approach"><div class="step"><strong>01</strong><div><b>Discover</b><br><span>Study workflows and real business challenges.</span></div></div><div class="step"><strong>02</strong><div><b>Validate</b><br><span>Test assumptions with industry stakeholders and available data.</span></div></div><div class="step"><strong>03</strong><div><b>Develop</b><br><span>Build a focused solution and measure its usefulness.</span></div></div><div class="step"><strong>04</strong><div><b>Expand</b><br><span>Improve and extend solutions based on proven needs.</span></div></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="eyebrow">Connect with us</div><h2>Let's explore better ways forward.</h2><p>Nexora is an early-stage proposed venture. We welcome thoughtful conversations with businesses, researchers and technology professionals interested in practical industry innovation.</p><p><strong>Email:</strong> <a href="mailto:monijasikandar688@gmail.com">monijasikandar688@gmail.com</a></p><p class="form-note">Or use the form below. Form submissions are processed when this site is deployed on Netlify.</p></div><form class="contact-form" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/success.html">
-<input type="hidden" name="form-name" value="contact">
-<div class="field" hidden><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></div><div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div><div class="field"><label for="interest">What are you interested in?</label><select id="interest" name="interest"><option>Agriculture</option><option>Resources and energy</option><option>Business intelligence</option><option>Other</option></select></div><div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div><button class="btn primary" type="submit">Send message <span aria-hidden="true">↗</span></button></form></div></section>
-</main>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Nexora home"><span class="brand-mark" aria-hidden="true">N</span><span>NEXORA<span>.</span></span></a>
+      <div class="nav-links" id="site-links">
+        <a href="#about">About</a>
+        <a href="#divisions">Divisions</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="nav-cta" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menu</button>
+      </div>
+    </nav>
+  </header>
 
-<div class="site-chat">
-<button class="chat-toggle" id="chat-toggle" type="button" aria-expanded="false" aria-controls="chat-panel"><span class="chat-spark" aria-hidden="true">✳</span> Ask Nexora</button>
-<section class="chat-panel" id="chat-panel" role="dialog" aria-label="Nexora AI assistant" hidden>
-<header class="chat-head"><span class="chat-brand"><small>Website assistant</small><strong>Nexora AI</strong></span><button class="chat-close" id="chat-close" type="button" aria-label="Close chat">×</button></header>
-<p class="chat-privacy">AI replies may be inaccurate. Messages are sent to OpenAI to generate replies; don’t share private information.</p>
-<div class="chat-messages" id="chat-messages" aria-live="polite"><div class="chat-bubble bot">Hi! I can answer questions about Nexora, its planned divisions, and how to get in touch.</div></div>
-<div class="chat-status" id="chat-status" aria-live="polite"></div>
-<form class="chat-form" id="chat-form"><label class="sr-only" for="chat-input">Ask a question about Nexora</label><textarea id="chat-input" name="message" rows="1" maxlength="1500" placeholder="Ask about Nexora…" required></textarea><button id="chat-send" type="submit">Send</button></form>
-</section>
-</div>
-<footer><div class="wrap foot"><span>© <span id="year"></span> Nexora Technologies — Concept website</span><span>Intelligence That Moves Industries.</span></div></footer>
-<script>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Technology · Agriculture · Industry</div>
+            <h1>Intelligence that moves <em>industries.</em></h1>
+            <p class="lead">Nexora Technologies is a proposed technology venture focused on turning complex industry challenges into practical, data-driven solutions.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#divisions">Explore our focus <span class="btn-arrow" aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="#about">Discover Nexora</a>
+            </div>
+            <a class="scroll-cue" href="#about"><span aria-hidden="true">↓</span> Scroll to explore</a>
+            <div class="stage-note"><span class="status-dot" aria-hidden="true"></span> Research first · Built around real needs</div>
+          </div>
+          <div class="model-shell" tabindex="0" role="group" aria-label="Interactive concept model of connected industry systems. Drag to rotate or use arrow keys.">
+            <div class="model-grid" aria-hidden="true"></div>
+            <div class="scene3d" role="img" aria-label="A rotating green globe with connected data points">
+              <div class="orbital-system" aria-hidden="true">
+                <div class="orbit"></div><div class="orbit orbit-two"></div><div class="planet"></div>
+                <span class="data-chip chip-one">✳</span><span class="data-chip chip-two">⌁</span><span class="data-chip chip-three">↗</span>
+              </div>
+            </div>
+            <div class="model-label">Nexora / Connected systems</div>
+            <div class="model-hint">Illustrative concept · no live data</div>
+            <div class="model-foot">Interactive concept · drag or use arrow keys to rotate</div>
+            <div class="model-controls">
+              <button class="model-control" id="pause-model" type="button" aria-pressed="false" aria-label="Pause model rotation">Ⅱ</button>
+              <button class="model-control" id="reset-model" type="button" aria-label="Reset model rotation">↺</button>
+            </div>
+          </div>
+        </div>
+        <div class="hero-metrics" aria-label="Nexora's research and development approach">
+          <div class="metric"><strong>01 / Discover</strong><span>Understand real challenges</span></div>
+          <div class="metric"><strong>02 / Build</strong><span>Create practical solutions</span></div>
+          <div class="metric"><strong>03 / Measure</strong><span>Focus on useful outcomes</span></div>
+          <div class="metric"><strong>04 / Expand</strong><span>Grow across industries</span></div>
+        </div>
+      </div>
+    </section>
 
-const chatToggle=document.querySelector('#chat-toggle');
-const chatPanel=document.querySelector('#chat-panel');
-const chatClose=document.querySelector('#chat-close');
-const chatForm=document.querySelector('#chat-form');
-const chatInput=document.querySelector('#chat-input');
-const chatMessages=document.querySelector('#chat-messages');
-const chatStatus=document.querySelector('#chat-status');
-const chatSend=document.querySelector('#chat-send');
-const chatHistory=[];
-function addChatMessage(text,role){const bubble=document.createElement('div');bubble.className='chat-bubble '+(role==='user'?'user':'bot');bubble.textContent=text;chatMessages.appendChild(bubble);chatMessages.scrollTop=chatMessages.scrollHeight}
-function setChatOpen(open){chatPanel.hidden=!open;chatToggle.setAttribute('aria-expanded',String(open));if(open)chatInput.focus();else chatToggle.focus()}
-chatToggle.addEventListener('click',()=>setChatOpen(chatPanel.hidden));
-chatClose.addEventListener('click',()=>setChatOpen(false));
-chatForm.addEventListener('submit',async event=>{event.preventDefault();const message=chatInput.value.trim();if(!message||chatSend.disabled)return;chatInput.value='';chatHistory.push({role:'user',content:message});if(chatHistory.length>10)chatHistory.splice(0,chatHistory.length-10);addChatMessage(message,'user');chatStatus.textContent='Thinking…';chatSend.disabled=true;try{const response=await fetch('/.netlify/functions/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:chatHistory})});let data={};try{data=await response.json()}catch{}if(!response.ok)throw new Error(data.error||'The assistant is unavailable. Please try again.');if(typeof data.reply!=='string'||!data.reply.trim())throw new Error('The assistant could not reply. Please try again.');chatHistory.push({role:'assistant',content:data.reply});if(chatHistory.length>10)chatHistory.splice(0,chatHistory.length-10);addChatMessage(data.reply,'assistant');chatStatus.textContent=''}catch(error){chatStatus.textContent=error.message||'Could not reach the assistant. Please try again.'}finally{chatSend.disabled=false;chatInput.focus()}});
-chatInput.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();chatForm.requestSubmit()}});
-const menuButton=document.querySelector('.menu-toggle');
-const menu=document.querySelector('#site-links');
-menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(open));menu.classList.toggle('open',open);menuButton.textContent=open?'Close':'Menu'});
-menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='Menu'}));
-const filterButtons=document.querySelectorAll('.filter');
-const cards=document.querySelectorAll('#division-cards .card');
-filterButtons.forEach(button=>button.addEventListener('click',()=>{const selected=button.dataset.filter;filterButtons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));cards.forEach(card=>{card.hidden=selected!=='all'&&card.dataset.category!==selected})}));
-const detail=document.querySelector('#division-detail');
-document.querySelectorAll('#division-cards [data-detail]').forEach(button=>button.addEventListener('click',()=>{detail.querySelector('h3').textContent=button.dataset.title;detail.querySelector('p').textContent=button.dataset.detail;detail.hidden=false;detail.scrollIntoView({behavior:'smooth',block:'nearest'})}));
+    <section class="content-section" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <div class="section-kicker">About Nexora</div>
+          <h2 class="section-title">Technology should solve meaningful problems.</h2>
+          <span class="stage-pill"><span class="status-dot" aria-hidden="true"></span> Proposed venture · Research stage</span>
+        </div>
+        <div class="about-copy reveal">
+          <p>Our vision is to help businesses make clearer, faster and more informed decisions through intelligent software, responsible AI and connected operational insights.</p>
+          <p>We plan to begin with agriculture and food-processing businesses, learn directly from industry needs, and expand into other sectors as our capabilities mature.</p>
+        </div>
+      </div>
+    </section>
 
-document.querySelector('#year').textContent=new Date().getFullYear();
-if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.card').forEach(card=>{card.addEventListener('pointermove',event=>{const box=card.getBoundingClientRect();const x=(event.clientX-box.left)/box.width-.5;const y=(event.clientY-box.top)/box.height-.5;card.style.setProperty('--tilt-x',(-y*3).toFixed(2)+'deg');card.style.setProperty('--tilt-y',(x*3).toFixed(2)+'deg')});card.addEventListener('pointerleave',()=>{card.style.setProperty('--tilt-x','0deg');card.style.setProperty('--tilt-y','0deg')})})}
-// Drag the globe to explore the 3D concept; controls pause or reset its motion.
-const model=document.querySelector('.model-shell');
-const modelCore=document.querySelector('.orbital-system');
-const pauseModel=document.querySelector('#pause-model');
-if(model&&modelCore){
- let dragging=false,startX=0,startY=0,tiltX=0,tiltY=0;
- model.addEventListener('pointerdown',event=>{if(event.target.closest('button'))return;dragging=true;startX=event.clientX;startY=event.clientY;model.setPointerCapture(event.pointerId)});
- model.addEventListener('pointermove',event=>{if(!dragging)return;tiltY+=(event.clientX-startX)*.45;tiltX=Math.max(-35,Math.min(35,tiltX-(event.clientY-startY)*.35));startX=event.clientX;startY=event.clientY;modelCore.style.setProperty('--tilt-x',tiltX+'deg');modelCore.style.setProperty('--tilt-y',tiltY+'deg')});
- const stopDrag=()=>dragging=false;model.addEventListener('pointerup',stopDrag);model.addEventListener('pointercancel',stopDrag);
- pauseModel?.addEventListener('click',()=>{const paused=model.classList.toggle('paused');pauseModel.setAttribute('aria-pressed',String(paused));pauseModel.setAttribute('aria-label',paused?'Resume model rotation':'Pause model rotation');pauseModel.textContent=paused?'▶':'Ⅱ'});
- document.querySelector('#reset-model')?.addEventListener('click',()=>{tiltX=0;tiltY=0;modelCore.style.setProperty('--tilt-x','0deg');modelCore.style.setProperty('--tilt-y','0deg')});
-}
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(element=>observer.observe(element));
-</script>
+    <section class="content-section divisions-section" id="divisions">
+      <div class="wrap">
+        <div class="section-heading-row reveal">
+          <div>
+            <div class="section-kicker">Our areas of focus</div>
+            <h2 class="section-title">Three connected technology divisions.</h2>
+          </div>
+          <p class="section-intro">A long-term structure designed to address production, resource and business challenges. These are planned areas of development, not currently available products.</p>
+        </div>
+
+        <div class="filter-row reveal" role="group" aria-label="Filter divisions">
+          <span class="filter-label">Explore by focus</span>
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All areas</button>
+          <button class="filter" type="button" data-filter="agriculture" aria-pressed="false">Agriculture</button>
+          <button class="filter" type="button" data-filter="resources" aria-pressed="false">Resources</button>
+          <button class="filter" type="button" data-filter="business" aria-pressed="false">Business</button>
+        </div>
+
+        <div class="division-grid" id="division-cards">
+          <article class="division-card reveal" data-category="agriculture">
+            <div class="division-art">
+              <img src="./assets/images/agri-field.svg" alt="Illustration of crop rows, field patterns and agricultural signals" width="900" height="520" loading="lazy" decoding="async">
+              <span class="art-caption">Agriculture · initial focus</span>
+            </div>
+            <div class="division-body">
+              <div class="card-topline"><span class="card-num">DIVISION 01</span><span class="card-status">Initial research focus</span></div>
+              <h3>Nexora Agri</h3>
+              <p>Agricultural intelligence for production visibility, crop insights and harvest forecasting.</p>
+              <div class="card-actions">
+                <button class="learn-more" type="button" data-title="Nexora Agri" data-detail="Explore practical tools for understanding crop conditions, improving production visibility and planning harvests." aria-controls="division-detail" aria-expanded="false">Learn more <span aria-hidden="true">→</span></button>
+                <a class="contact-choice" href="#contact" data-interest="agriculture">Share a challenge <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="division-card reveal" data-category="resources">
+            <div class="division-art">
+              <img src="./assets/images/resource-systems.svg" alt="Illustration connecting water, energy and operational resource flows" width="900" height="520" loading="lazy" decoding="async">
+              <span class="art-caption">Resource systems · planned division</span>
+            </div>
+            <div class="division-body">
+              <div class="card-topline"><span class="card-num">DIVISION 02</span><span class="card-status">Long-term vision</span></div>
+              <h3>Nexora Resource</h3>
+              <p>Data-led approaches to monitoring and optimizing water, energy and operational resources.</p>
+              <div class="card-actions">
+                <button class="learn-more" type="button" data-title="Nexora Resource" data-detail="Investigate ways to track resource use and help teams make clearer decisions about water, energy and operations." aria-controls="division-detail" aria-expanded="false">Learn more <span aria-hidden="true">→</span></button>
+                <a class="contact-choice" href="#contact" data-interest="resources">Share a challenge <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="division-card reveal" data-category="business">
+            <div class="division-art">
+              <img src="./assets/images/business-network.svg" alt="Illustration of connected business, supply and inventory nodes" width="900" height="520" loading="lazy" decoding="async">
+              <span class="art-caption">Business intelligence · planned division</span>
+            </div>
+            <div class="division-body">
+              <div class="card-topline"><span class="card-num">DIVISION 03</span><span class="card-status">Long-term vision</span></div>
+              <h3>Nexora Business</h3>
+              <p>Business intelligence for procurement, inventory, supply-chain visibility and better planning.</p>
+              <div class="card-actions">
+                <button class="learn-more" type="button" data-title="Nexora Business" data-detail="Connect operational information to support clearer procurement, inventory and supply-chain planning." aria-controls="division-detail" aria-expanded="false">Learn more <span aria-hidden="true">→</span></button>
+                <a class="contact-choice" href="#contact" data-interest="business">Share a challenge <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="division-detail" id="division-detail" aria-live="polite" hidden>
+          <div><h3></h3><p data-detail-copy></p></div>
+          <a class="btn btn-primary detail-link" id="detail-contact" href="#contact" data-interest="agriculture">Discuss this focus <span class="btn-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section market-section">
+      <div class="wrap market-grid">
+        <div class="market-card reveal">
+          <div class="eyebrow">First market</div>
+          <h3>Starting with agriculture. Built with industry in mind.</h3>
+          <p>Our initial research focus is commercial agriculture and food processing, including the mango value chain. We aim to understand operational needs before selecting and building a first product.</p>
+          <div class="industry-pills" aria-label="Industries of interest">
+            <span class="industry-pill">Agriculture</span><span class="industry-pill">Food processing</span><span class="industry-pill">Manufacturing</span><span class="industry-pill">Logistics</span><span class="industry-pill">Energy</span>
+          </div>
+        </div>
+        <div class="reveal" id="approach">
+          <p class="steps-heading">A research-first approach</p>
+          <div class="steps">
+            <article class="step"><span class="step-number">01</span><div><h3>Discover</h3><p>Study workflows and real business challenges.</p></div></article>
+            <article class="step"><span class="step-number">02</span><div><h3>Validate</h3><p>Test assumptions with industry stakeholders and available data.</p></div></article>
+            <article class="step"><span class="step-number">03</span><div><h3>Develop</h3><p>Build a focused solution and measure its usefulness.</p></div></article>
+            <article class="step"><span class="step-number">04</span><div><h3>Expand</h3><p>Improve and extend solutions based on proven needs.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section contact-section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <div class="section-kicker">Connect with us</div>
+          <h2 class="section-title">Let's explore better ways forward.</h2>
+          <p>Nexora is an early-stage proposed venture. We welcome thoughtful conversations with businesses, researchers and technology professionals interested in practical industry innovation.</p>
+          <p><strong>Email:</strong> <a class="contact-email" href="mailto:monijasikandar688@gmail.com">monijasikandar688@gmail.com</a></p>
+          <p class="form-note">Or use the form below. Form submissions are processed when this site is deployed on Netlify.</p>
+        </div>
+        <form class="contact-form reveal" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="./success.html">
+          <input type="hidden" name="form-name" value="contact">
+          <div class="field" hidden><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></div>
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="interest">What are you interested in?</label><select id="interest" name="interest"><option value="Agriculture">Agriculture</option><option value="Resources and energy">Resources and energy</option><option value="Business intelligence">Business intelligence</option><option value="Other">Other</option></select></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <button class="btn btn-primary" type="submit">Send message <span class="btn-arrow" aria-hidden="true">↗</span></button>
+          <p class="form-routing">On GitHub Pages, sending opens your email app with a draft. On Netlify, the form is handled by Netlify Forms.</p>
+          <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="site-chat">
+    <button class="chat-toggle" id="chat-toggle" type="button" aria-expanded="false" aria-controls="chat-panel"><span class="chat-spark" aria-hidden="true">✳</span> Ask Nexora</button>
+    <section class="chat-panel" id="chat-panel" role="dialog" aria-label="Nexora AI assistant" aria-modal="false" hidden>
+      <header class="chat-head"><span class="chat-brand"><small>Website assistant</small><strong>Nexora AI</strong></span><button class="chat-close" id="chat-close" type="button" aria-label="Close chat">×</button></header>
+      <p class="chat-privacy">AI replies may be inaccurate. Messages are sent to OpenAI to generate replies; don’t share private information. Replies require the Netlify server deployment.</p>
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"><div class="chat-bubble bot">Hi! I can answer questions about Nexora, its planned divisions, and how to get in touch.</div></div>
+      <div class="chat-status" id="chat-status" role="status" aria-live="polite"></div>
+      <form class="chat-form" id="chat-form"><label class="sr-only" for="chat-input">Ask a question about Nexora</label><textarea id="chat-input" name="message" rows="1" maxlength="1500" placeholder="Ask about Nexora…" required></textarea><button id="chat-send" type="submit">Send</button></form>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span class="footer-brand">© <span id="year"></span> Nexora Technologies — Concept website</span>
+      <span class="footer-tagline">Intelligence That Moves Industries.</span>
+    </div>
+  </footer>
 </body>
 </html>
